@@ -1,0 +1,33 @@
+
+.about-img {
+    display: block;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 450px;     /* consistent width */
+    height: 300px;        /* forces identical height */
+    object-fit: cover;   
+    border-radius: 8px;
+}
+a:hover {
+    text-decoration: underline;
+    font-weight: bold;
+}
+a:visited {
+    color: blue;
+}
+.resumelistheading {
+    font-weight: bold;
+    font-style: normal;
+}
+.underline {
+    text-decoration: underline;
+}
+.bold {font-weight: bold;}
+.justify {text-align: justify;}
+
+.box1 {
+    border-width: 1px;
+    border-style: solid;
+    border-color: grey;
+}
+
